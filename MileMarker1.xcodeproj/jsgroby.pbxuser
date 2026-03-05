@@ -1,0 +1,585 @@
+// !$*UTF8*$!
+{
+	1D3623240D0F684500981E51 /* MileMarkerAppDelegate.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 507}}";
+			sepNavSelRange = "{367, 0}";
+			sepNavVisRange = "{280, 510}";
+			sepNavWindowFrame = "{{486, 34}, {786, 844}}";
+		};
+	};
+	1D3623250D0F684500981E51 /* MileMarkerAppDelegate.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 2678}}";
+			sepNavSelRange = "{2686, 0}";
+			sepNavVisRange = "{6292, 268}";
+			sepNavWindowFrame = "{{514, 34}, {786, 844}}";
+		};
+	};
+	1D6058900D05DD3D006BFB54 /* MileMarker1 */ = {
+		activeExec = 0;
+		executables = (
+			3F936D211134712B00D2E392 /* MileMarker1 */,
+		);
+	};
+	28A0AAE50D9B0CCF005BE974 /* MileMarker1_Prefix.pch */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1152, 236}}";
+			sepNavSelRange = "{182, 0}";
+			sepNavVisRange = "{0, 224}";
+		};
+	};
+	28C286DF0D94DF7D0034E888 /* RootViewController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 364}}";
+			sepNavSelRange = "{108, 0}";
+			sepNavVisRange = "{28, 647}";
+			sepNavWindowFrame = "{{377, 33}, {786, 844}}";
+		};
+	};
+	28C286E00D94DF7D0034E888 /* RootViewController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1153, 4576}}";
+			sepNavSelRange = "{8242, 0}";
+			sepNavVisRange = "{1227, 702}";
+			sepNavWindowFrame = "{{625, 33}, {806, 845}}";
+		};
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Release;
+		activeExecutable = 3F936D211134712B00D2E392 /* MileMarker1 */;
+		activeSDKPreference = iphonesimulator3.2;
+		activeTarget = 1D6058900D05DD3D006BFB54 /* MileMarker1 */;
+		addToTargets = (
+			1D6058900D05DD3D006BFB54 /* MileMarker1 */,
+		);
+		breakpoints = (
+			3F048B5F11383739000788AE /* AddViewController.m:186 */,
+			3F048B6C11383832000788AE /* LogEntry.m:99 */,
+			3F048B7311383D50000788AE /* MileMarkerAppDelegate.m:203 */,
+		);
+		codeSenseManager = 3F936D391134714700D2E392 /* Code sense */;
+		executables = (
+			3F936D211134712B00D2E392 /* MileMarker1 */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXExecutablesDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXExecutablesDataSource_NameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					22,
+					300,
+					815,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXExecutablesDataSource_ActiveFlagID,
+					PBXExecutablesDataSource_NameID,
+					PBXExecutablesDataSource_CommentsID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					184,
+					20,
+					48,
+					43,
+					43,
+					20,
+					20,
+					382,
+					809,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+					PBXFileDataSource_SCM_ColumnID,
+					PBXFileDataSource_Path_ColumnID,
+					PBXFileDataSource_Comments_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					887,
+					60,
+					20,
+					48,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 312762025;
+			PBXWorkspaceStateSaveDate = 312762025;
+		};
+		perUserProjectItems = {
+			3F02E7AD11EE3A7A00511A3A /* PBXTextBookmark */ = 3F02E7AD11EE3A7A00511A3A /* PBXTextBookmark */;
+			3F16C61111C1A38000896D6C /* PBXBookmark */ = 3F16C61111C1A38000896D6C /* PBXBookmark */;
+			3F16C61211C1A38000896D6C /* PBXBookmark */ = 3F16C61211C1A38000896D6C /* PBXBookmark */;
+			3F18823D12A53DAE003E66E6 /* PlistBookmark */ = 3F18823D12A53DAE003E66E6 /* PlistBookmark */;
+			3F1FB0401154B93E00187536 /* PBXTextBookmark */ = 3F1FB0401154B93E00187536 /* PBXTextBookmark */;
+			3F4BE51A11C0990200A92453 /* PBXTextBookmark */ = 3F4BE51A11C0990200A92453 /* PBXTextBookmark */;
+			3F6B24E6117E00BC009E143A /* PBXTextBookmark */ = 3F6B24E6117E00BC009E143A /* PBXTextBookmark */;
+			3F7A190211E3BEDF003761BF /* PBXTextBookmark */ = 3F7A190211E3BEDF003761BF /* PBXTextBookmark */;
+			3F942B7211DC224500230874 /* PlistBookmark */ = 3F942B7211DC224500230874 /* PlistBookmark */;
+			3F942B7411DC224500230874 /* PBXTextBookmark */ = 3F942B7411DC224500230874 /* PBXTextBookmark */;
+			3F942B7511DC224500230874 /* PBXTextBookmark */ = 3F942B7511DC224500230874 /* PBXTextBookmark */;
+			3F942B7C11DC224500230874 /* PBXTextBookmark */ = 3F942B7C11DC224500230874 /* PBXTextBookmark */;
+			3FB4A30A11856224005A0C9A /* PBXTextBookmark */ = 3FB4A30A11856224005A0C9A /* PBXTextBookmark */;
+			3FC6D7ED121472D300946D00 /* PBXTextBookmark */ = 3FC6D7ED121472D300946D00 /* PBXTextBookmark */;
+			3FC6D7EE121472D300946D00 /* PlistBookmark */ = 3FC6D7EE121472D300946D00 /* PlistBookmark */;
+			3FE2640411ECE33100B015C2 /* PBXTextBookmark */ = 3FE2640411ECE33100B015C2 /* PBXTextBookmark */;
+			3FE2640611ECE33100B015C2 /* PBXTextBookmark */ = 3FE2640611ECE33100B015C2 /* PBXTextBookmark */;
+			3FE2640811ECE33100B015C2 /* PBXBookmark */ = 3FE2640811ECE33100B015C2 /* PBXBookmark */;
+			3FE2640911ECE33100B015C2 /* PBXTextBookmark */ = 3FE2640911ECE33100B015C2 /* PBXTextBookmark */;
+			3FE81F3C11442EA5006A6882 /* PBXTextBookmark */ = 3FE81F3C11442EA5006A6882 /* PBXTextBookmark */;
+			3FF728FF114307A300F0D856 /* PBXTextBookmark */ = 3FF728FF114307A300F0D856 /* PBXTextBookmark */;
+			3FF8A20A11E8E6E60069A24C /* PBXTextBookmark */ = 3FF8A20A11E8E6E60069A24C /* PBXTextBookmark */;
+			3FFB667611DC22B000B4DC04 /* PBXTextBookmark */ = 3FFB667611DC22B000B4DC04 /* PBXTextBookmark */;
+		};
+		sourceControlManager = 3F936D381134714700D2E392 /* Source Control */;
+		userBuildSettings = {
+			OBJROOT = "$(SYMROOT)";
+			SYMROOT = "/Users/jsgroby/Development Files/XCode/iPhone Apps/Builds/MileMarker";
+		};
+	};
+	3F02E7AD11EE3A7A00511A3A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F04CEAA113D8E9300BEBB09 /* SecondViewController.m */;
+		name = "SecondViewController.m: 6";
+		rLen = 22;
+		rLoc = 112;
+		rType = 0;
+		vrLen = 277;
+		vrLoc = 0;
+	};
+	3F048B5F11383739000788AE /* AddViewController.m:186 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 3FFA23B10EB69E4800EB1972 /* AddViewController.m */;
+		functionName = "-save_Clicked:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 186;
+		location = MileMarker;
+		modificationTime = 289604984.027482;
+		originalNumberOfMultipleMatches = 1;
+		state = 1;
+	};
+	3F048B6C11383832000788AE /* LogEntry.m:99 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 3F77431D0EB4DAF700467C37 /* LogEntry.m */;
+		functionName = "-addLogEntry";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 99;
+		location = MileMarker;
+		modificationTime = 289604984.027755;
+		originalNumberOfMultipleMatches = 1;
+		state = 1;
+	};
+	3F048B7311383D50000788AE /* MileMarkerAppDelegate.m:203 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		countType = 0;
+		delayBeforeContinue = 0;
+		fileReference = 1D3623250D0F684500981E51 /* MileMarkerAppDelegate.m */;
+		functionName = "-addLogEntry:";
+		hitCount = 0;
+		ignoreCount = 0;
+		lineNumber = 203;
+		location = MileMarker;
+		modificationTime = 289604984.0277799;
+		originalNumberOfMultipleMatches = 1;
+		state = 1;
+	};
+	3F04CEA9113D8E9300BEBB09 /* SecondViewController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 339}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 345}";
+			sepNavWindowFrame = "{{15, 33}, {786, 844}}";
+		};
+	};
+	3F04CEAA113D8E9300BEBB09 /* SecondViewController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 598}}";
+			sepNavSelRange = "{112, 22}";
+			sepNavVisRange = "{0, 277}";
+			sepNavWindowFrame = "{{15, 33}, {786, 844}}";
+		};
+	};
+	3F16C61111C1A38000896D6C /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 3F048B8D11383EBF000788AE /* Default.png */;
+	};
+	3F16C61211C1A38000896D6C /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 3F048B8B11383EB4000788AE /* mm_icon.png */;
+	};
+	3F18823D12A53DAE003E66E6 /* PlistBookmark */ = {
+		isa = PlistBookmark;
+		fRef = 8D1107310486CEB800E47090 /* Info.plist */;
+		fallbackIsa = PBXBookmark;
+		isK = 0;
+		kPath = (
+		);
+		name = "/Users/jsgroby/Development/XCode/iPhone Apps/MileMarker1/Info.plist";
+		rLen = 0;
+		rLoc = 9223372036854775807;
+	};
+	3F1FB0401154B93E00187536 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F7472940EBD390A007100DC /* EditViewController.h */;
+		name = "EditViewController.h: 9";
+		rLen = 0;
+		rLoc = 165;
+		rType = 0;
+		vrLen = 679;
+		vrLoc = 0;
+	};
+	3F22BB3611C6B98000C49F6A /* mm1.plist */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{15, 33}, {786, 844}}";
+		};
+	};
+	3F4BE51A11C0990200A92453 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F77431C0EB4DAF700467C37 /* LogEntry.h */;
+		name = "LogEntry.h: 6";
+		rLen = 0;
+		rLoc = 84;
+		rType = 0;
+		vrLen = 670;
+		vrLoc = 536;
+	};
+	3F6B24E6117E00BC009E143A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3FFA23B00EB69E4800EB1972 /* AddViewController.h */;
+		name = "AddViewController.h: 5";
+		rLen = 0;
+		rLoc = 58;
+		rType = 0;
+		vrLen = 466;
+		vrLoc = 157;
+	};
+	3F7472940EBD390A007100DC /* EditViewController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 390}}";
+			sepNavSelRange = "{165, 0}";
+			sepNavVisRange = "{0, 679}";
+			sepNavWindowFrame = "{{15, 33}, {786, 844}}";
+		};
+	};
+	3F7472950EBD390A007100DC /* EditViewController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 1456}}";
+			sepNavSelRange = "{2895, 0}";
+			sepNavVisRange = "{227, 551}";
+			sepNavWindowFrame = "{{653, 34}, {786, 844}}";
+		};
+	};
+	3F77431C0EB4DAF700467C37 /* LogEntry.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 650}}";
+			sepNavSelRange = "{84, 0}";
+			sepNavVisRange = "{536, 670}";
+			sepNavWindowFrame = "{{15, 33}, {786, 844}}";
+		};
+	};
+	3F77431D0EB4DAF700467C37 /* LogEntry.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 3341}}";
+			sepNavSelRange = "{7156, 0}";
+			sepNavVisRange = "{6772, 393}";
+			sepNavWindowFrame = "{{242, 33}, {1198, 845}}";
+		};
+	};
+	3F77A25E0EBCC99500EF0B38 /* DetailViewController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 312}}";
+			sepNavSelRange = "{174, 0}";
+			sepNavVisRange = "{0, 511}";
+			sepNavWindowFrame = "{{15, 33}, {786, 844}}";
+		};
+	};
+	3F77A25F0EBCC99500EF0B38 /* DetailViewController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 2925}}";
+			sepNavSelRange = "{93, 0}";
+			sepNavVisRange = "{0, 685}";
+			sepNavWindowFrame = "{{653, 34}, {786, 844}}";
+		};
+	};
+	3F7A190211E3BEDF003761BF /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F77431D0EB4DAF700467C37 /* LogEntry.m */;
+		name = "LogEntry.m: 227";
+		rLen = 0;
+		rLoc = 7156;
+		rType = 0;
+		vrLen = 393;
+		vrLoc = 6772;
+	};
+	3F936D211134712B00D2E392 /* MileMarker1 */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = MileMarker1;
+		savedGlobals = {
+		};
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+		variableFormatDictionary = {
+		};
+	};
+	3F936D381134714700D2E392 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = MileMarker1;
+			};
+		};
+	};
+	3F936D391134714700D2E392 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	3F942B4011DBD0C900230874 /* FlurryAdDelegate.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 455}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 483}";
+		};
+	};
+	3F942B4111DBD0C900230874 /* FlurryAPI.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 1300}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 572}";
+		};
+	};
+	3F942B7211DC224500230874 /* PlistBookmark */ = {
+		isa = PlistBookmark;
+		fRef = 3F22BB3611C6B98000C49F6A /* mm1.plist */;
+		fallbackIsa = PBXBookmark;
+		isK = 0;
+		kPath = (
+			MarketingKey,
+		);
+		name = /Users/jsgroby/Desktop/MileMarker/mm1.plist;
+		rLen = 0;
+		rLoc = 9223372036854775808;
+	};
+	3F942B7411DC224500230874 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F942B4011DBD0C900230874 /* FlurryAdDelegate.h */;
+		name = "FlurryAdDelegate.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 483;
+		vrLoc = 0;
+	};
+	3F942B7511DC224500230874 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F942B4111DBD0C900230874 /* FlurryAPI.h */;
+		name = "FlurryAPI.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 572;
+		vrLoc = 0;
+	};
+	3F942B7C11DC224500230874 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F04CEA9113D8E9300BEBB09 /* SecondViewController.h */;
+		name = "SecondViewController.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 345;
+		vrLoc = 0;
+	};
+	3FB4A30A11856224005A0C9A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F77A25F0EBCC99500EF0B38 /* DetailViewController.m */;
+		name = "DetailViewController.m: 6";
+		rLen = 0;
+		rLoc = 93;
+		rType = 0;
+		vrLen = 685;
+		vrLoc = 0;
+	};
+	3FC6D7ED121472D300946D00 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623250D0F684500981E51 /* MileMarkerAppDelegate.m */;
+		name = "MileMarkerAppDelegate.m: 99";
+		rLen = 0;
+		rLoc = 2686;
+		rType = 0;
+		vrLen = 268;
+		vrLoc = 6292;
+	};
+	3FC6D7EE121472D300946D00 /* PlistBookmark */ = {
+		isa = PlistBookmark;
+		fRef = 8D1107310486CEB800E47090 /* Info.plist */;
+		fallbackIsa = PBXBookmark;
+		isK = 0;
+		kPath = (
+			UIPrerenderedIcon,
+		);
+		name = "/Users/jsgroby/Development Files/XCode/iPhone Apps/MileMarker1/Info.plist";
+		rLen = 0;
+		rLoc = 9223372036854775808;
+	};
+	3FE2640411ECE33100B015C2 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F7472950EBD390A007100DC /* EditViewController.m */;
+		name = "EditViewController.m: 93";
+		rLen = 0;
+		rLoc = 2895;
+		rType = 0;
+		vrLen = 551;
+		vrLoc = 227;
+	};
+	3FE2640611ECE33100B015C2 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623240D0F684500981E51 /* MileMarkerAppDelegate.h */;
+		name = "MileMarkerAppDelegate.h: 18";
+		rLen = 0;
+		rLoc = 367;
+		rType = 0;
+		vrLen = 510;
+		vrLoc = 280;
+	};
+	3FE2640811ECE33100B015C2 /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 3F942B3D11DB986C00230874 /* mm1-v2.0-info-vert-iphone.png */;
+	};
+	3FE2640911ECE33100B015C2 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 28C286E00D94DF7D0034E888 /* RootViewController.m */;
+		name = "RootViewController.m: 234";
+		rLen = 0;
+		rLoc = 8242;
+		rType = 0;
+		vrLen = 702;
+		vrLoc = 1227;
+	};
+	3FE81F3C11442EA5006A6882 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 28A0AAE50D9B0CCF005BE974 /* MileMarker1_Prefix.pch */;
+		name = "MileMarker_Prefix.pch: 8";
+		rLen = 0;
+		rLoc = 182;
+		rType = 0;
+		vrLen = 224;
+		vrLoc = 0;
+	};
+	3FF728FF114307A300F0D856 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3F77A25E0EBCC99500EF0B38 /* DetailViewController.h */;
+		name = "DetailViewController.h: 9";
+		rLen = 0;
+		rLoc = 174;
+		rType = 0;
+		vrLen = 504;
+		vrLoc = 0;
+	};
+	3FF8A20A11E8E6E60069A24C /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 28C286DF0D94DF7D0034E888 /* RootViewController.h */;
+		name = "RootViewController.h: 6";
+		rLen = 0;
+		rLoc = 108;
+		rType = 0;
+		vrLen = 647;
+		vrLoc = 28;
+	};
+	3FFA23B00EB69E4800EB1972 /* AddViewController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 377}}";
+			sepNavSelRange = "{58, 0}";
+			sepNavVisRange = "{157, 466}";
+			sepNavWindowFrame = "{{654, 34}, {786, 844}}";
+		};
+	};
+	3FFA23B10EB69E4800EB1972 /* AddViewController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1105, 2665}}";
+			sepNavSelRange = "{2790, 0}";
+			sepNavVisRange = "{2398, 876}";
+			sepNavWindowFrame = "{{378, 34}, {786, 844}}";
+		};
+	};
+	3FFB667611DC22B000B4DC04 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 3FFA23B10EB69E4800EB1972 /* AddViewController.m */;
+		name = "AddViewController.m: 96";
+		rLen = 0;
+		rLoc = 2790;
+		rType = 0;
+		vrLen = 876;
+		vrLoc = 2398;
+	};
+	8D1107310486CEB800E47090 /* Info.plist */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{442, 34}, {786, 844}}";
+		};
+	};
+}

@@ -1,0 +1,9 @@
+//
+// Prefix header for all source files of the 'MileMarker' target in the 'MileMarker' project
+//
+
+#ifdef __OBJC__
+    #import <Foundation/Foundation.h>
+    #import <UIKit/UIKit.h>
+	#import "MileMarkerAppDelegate.h"
+#endif
